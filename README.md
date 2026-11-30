@@ -4,7 +4,7 @@ MATLAB code to reproduce the figures in the paper "When Local Cumulants Determin
 
 ## Overview
 
-The paper studies whether a signal can be recovered from its local cumulants and how stable this reconstruction is.
+The paper studies whether a signal can be recovered from its local cumulants and how stable is the reconstruction.
 
 ## Reproducing the figures
 
