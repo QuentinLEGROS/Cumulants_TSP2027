@@ -1,10 +1,10 @@
 # When Local Cumulants Determine Signals
 
-MATLAB code accompanying the paper "When Local Cumulants Determine Signals" by Quentin Legros.
+MATLAB code to reproduce the figures in the paper "When Local Cumulants Determine Signals".
 
 ## Overview
 
-This work investigates the information retained by local cumulants computed over overlapping windows. It establishes conditions for exact signal recovery, characterizes the ambiguities of the representation, and studies the stability of its inverse through the Jacobian of the local cumulant map.
+The paper studies whether a signal can be recovered from its local cumulants and how stable this reconstruction is.
 
 ## Reproducing the figures
 
