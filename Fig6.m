@@ -22,7 +22,7 @@ nMC = 100;
 chains = [7 13 19];
 levels = [-0.5 0.25 0.75];
 epsilon = 1e-2;
-names = {'Generic signal','Three nearly constant chains'};
+names = {'Original signal','Three nearly constant chains'};
 
 % Fixed unit-RMS ramps for the three nearly constant chains.
 variation = cell(1,length(chains));
@@ -87,6 +87,7 @@ ylabel('Maximum normalized amplification')
 xticks(Qset)
 xlim([1.8 4.2])
 grid on
+axis square
 legend('Location','best')
 
 % Gain reduction for each signal when adding one cumulant order.

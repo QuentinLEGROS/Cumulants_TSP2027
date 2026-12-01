@@ -78,6 +78,7 @@ grid on
 xlabel('Within-chain variation amplitude \epsilon')
 ylabel('Maximum normalized amplification')
 legend('Location','best')
+axis square
 print(fig,'./figs/Fig4.png','-dpng','-r320')
 savefig(fig,'./figs/Fig4.fig')
 fprintf('Nullities at epsilon=0 for increasing Delta: ');

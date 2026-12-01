@@ -43,8 +43,7 @@ y([i_swap j_swap]) = y([j_swap i_swap]);
 % Relative discrepancy for each cumulant order.
 cumulant_error = zeros(Q,1);
 for q = 1:Q
-    reference = max(1,max(abs(Kx(:,q))));
-    cumulant_error(q) = max(abs(Kx(:,q)-Ky(:,q)))/reference;
+    cumulant_error(q) = max(abs(Kx(:,q)-Ky(:,q)));
 end
 
 fprintf('Maximum relative discrepancy between local cumulants: %.3g\n', ...
@@ -76,7 +75,8 @@ axis square
 xlim([1 Q])
 xticks(1:Q)
 xlabel('Cumulant order q')
-ylabel('Normalized discrepancy')
+ylabel('Maximum absolute error')
+
 exportgraphics(fig,'./figs/Fig3.pdf','ContentType','vector')
 exportgraphics(fig,'./figs/Fig3.png','Resolution',600)
 savefig(fig,'./figs/Fig3.fig')

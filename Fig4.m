@@ -75,8 +75,9 @@ for c = 1:length(Nset)
 end
 set(gca,'YScale','log')
 grid on
-xlabel('coefficient ratio \rho = 2T/N')
+xlabel('Coefficient ratio \rho = QT/N')
 ylabel('Maximum normalized amplification')
 legend('Location','best')
+axis square
 print(fig,'./figs/Fig3a.png','-dpng','-r320')
 savefig(fig,'./figs/Fig3a.fig')
