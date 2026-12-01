@@ -21,6 +21,10 @@ Each MATLAB script generates the corresponding figure in the paper.
 
 Run each script from the root directory of the repository. The required MATLAB functions are provided in the `functions` folder.
 
+## Acknowledgment
+
+ChatGPT (OpenAI) was used to assist in developing and revising the MATLAB code.
+
 ## Contact
 
 Quentin Legros  
